@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#100919" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Birthday Wish Craft — 3D Interactive Birthday Card</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Caveat:wght@500;700&family=DM+Serif+Display&family=Dancing+Script:wght@600;700&family=Fredoka:wght@500;600;700&family=IBM+Plex+Mono:wght@500;700&family=Inter:wght@400;500;600;700;800&family=Style+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/templates.css" />
+</head>
+<body>
+  <!-- Dynamic 3D Aurora Ambient Background -->
+  <div id="ambient-bg" class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+  </div>
+
+  <!-- Sender Builder App -->
+  <main id="builder-root" class="builder-root" aria-live="polite"></main>
+
+  <!-- Modal Layer -->
+  <div id="modal-root" class="modal-root" hidden></div>
+
+  <!-- Fullscreen Recipient Experience Player -->
+  <div id="player-root" class="player-root" hidden>
+    <div class="player-chrome" id="player-chrome">
+      <button type="button" class="chrome-btn" id="player-close-btn" aria-label="Close">✕</button>
+      <div class="player-chrome-right">
+        <button type="button" class="chrome-btn" id="player-mute-btn" aria-label="Toggle music">🔊</button>
+        <button type="button" class="chrome-btn" id="player-restart-btn" aria-label="Replay">↻</button>
+      </div>
+    </div>
+    <div id="player-stage" class="player-stage"></div>
+  </div>
+
+  <!-- Toast notifications -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/artwork.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/templates.js"></script>
+  <script src="js/share.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
